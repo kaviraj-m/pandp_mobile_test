@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753480045742",
+    "project_id": "pandp-16679",
+    "storage_bucket": "pandp-16679.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753480045742:android:4f929efc3ab2cf61be093f",
+        "android_client_info": {
+          "package_name": "com.pandp.pandp_mobile_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9Nj-hs3rQSVkP84mtBBMzmUwKUhnUycc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
